@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>パックマン風迷路ゲーム | game_L914_pacman_maze</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header>
+  <h1>パックマン風迷路ゲーム <span class="badge">game_L914_pacman_maze</span></h1>
+  <small>Canvasで動く簡易パックマン。矢印キーで移動し、ドットを全て食べるとクリア。ゴーストに当たるとゲームオーバー。</small>
+</header>
+<main class="grid" style="grid-template-columns: 1fr; gap:14px;">
+  <div class="card">
+    <div class="row" id="topbar"></div>
+    <hr />
+    <canvas id="game" width="900" height="540"></canvas>
+    <p class="note" style="margin:10px 0 0 0">矢印キーで移動 / Rでリスタート</p>
+  </div>
+  <div class="card">
+    <h2 style="margin:0 0 6px 0; font-size:16px;">操作方法</h2>
+    <div class="note" id="howto"></div>
+  </div>
+</main>
+<script src="main.js"></script>
+</body>
+</html>
